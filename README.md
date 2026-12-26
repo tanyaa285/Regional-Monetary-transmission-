@@ -34,5 +34,5 @@ Because this model only looks at the direct relationship between policy interest
 * `README.md` — Overview of the research project.
 * `housing_econometrics.py` — Core Python script for data cleaning, regression, and visualization.
 * `Housing_analysis_report.pdf` — Research report detailing the methodology and results *
-* `all_india_hpi.xlsx` — All-India House Price Index dataset.
+* `all_india_hpi_data.xlsx` — All-India House Price Index dataset.
 * `INTDSRINM193N.csv` — Central bank discount lending rates dataset.
